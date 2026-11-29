@@ -115,11 +115,11 @@
  <summary>Recent activity</summary>
     
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#762](https://github.com/Nauro-AI/nauro/pull/762) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-2. 🎉 Merged PR [#761](https://github.com/Nauro-AI/nauro/pull/761) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-3. 🗣 Commented on [#758](https://github.com/Nauro-AI/nauro/issues/758#issuecomment-7236024469) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-4. 💪 Opened PR [#762](https://github.com/Nauro-AI/nauro/pull/762) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-5. 🗣 Commented on [#760](https://github.com/Nauro-AI/nauro/issues/760#issuecomment-7226762236) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+1. 🗣 Commented on [#769](https://github.com/Nauro-AI/nauro/issues/769#issuecomment-7244660638) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+2. 💪 Opened PR [#776](https://github.com/Nauro-AI/nauro/pull/776) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+3. 🎉 Merged PR [#762](https://github.com/Nauro-AI/nauro/pull/762) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+4. 🎉 Merged PR [#761](https://github.com/Nauro-AI/nauro/pull/761) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+5. 🗣 Commented on [#758](https://github.com/Nauro-AI/nauro/issues/758#issuecomment-7236024469) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
 <!--END_SECTION:activity-->
 
 </details>
