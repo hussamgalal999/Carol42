@@ -115,11 +115,11 @@
  <summary>Recent activity</summary>
     
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#61](https://github.com/homeframe/homeframe/pull/61) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-2. 🗣 Commented on [#794](https://github.com/Nauro-AI/nauro/pull/794#issuecomment-7338344323) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-3. 🗣 Commented on [#25](https://github.com/homeframe/homeframe/issues/25#issuecomment-7304277466) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-4. 💪 Opened PR [#35](https://github.com/homeframe/homeframe/pull/35) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-5. 🗣 Commented on [#794](https://github.com/Nauro-AI/nauro/pull/794#issuecomment-7289594647) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+1. 🗣 Commented on [#74](https://github.com/homeframe/homeframe/issues/74#issuecomment-7389920591) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+2. 🗣 Commented on [#794](https://github.com/Nauro-AI/nauro/pull/794#issuecomment-7371150060) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+3. 💪 Opened PR [#61](https://github.com/homeframe/homeframe/pull/61) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+4. 🗣 Commented on [#794](https://github.com/Nauro-AI/nauro/pull/794#issuecomment-7338344323) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+5. 🗣 Commented on [#25](https://github.com/homeframe/homeframe/issues/25#issuecomment-7304277466) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
 <!--END_SECTION:activity-->
 
 </details>
