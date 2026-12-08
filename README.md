@@ -115,11 +115,11 @@
  <summary>Recent activity</summary>
     
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#220](https://github.com/homeframe/homeframe/pull/220) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-2. 💪 Opened PR [#219](https://github.com/homeframe/homeframe/pull/219) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-3. 💪 Opened PR [#203](https://github.com/homeframe/homeframe/pull/203) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-4. 🗣 Commented on [#188](https://github.com/homeframe/homeframe/pull/188#issuecomment-7478383443) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-5. 💪 Opened PR [#188](https://github.com/homeframe/homeframe/pull/188) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+1. 💪 Opened PR [#229](https://github.com/homeframe/homeframe/pull/229) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+2. 💪 Opened PR [#220](https://github.com/homeframe/homeframe/pull/220) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+3. 💪 Opened PR [#219](https://github.com/homeframe/homeframe/pull/219) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+4. 💪 Opened PR [#203](https://github.com/homeframe/homeframe/pull/203) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+5. 🗣 Commented on [#188](https://github.com/homeframe/homeframe/pull/188#issuecomment-7478383443) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
 <!--END_SECTION:activity-->
 
 </details>
