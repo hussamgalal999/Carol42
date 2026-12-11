@@ -115,11 +115,11 @@
  <summary>Recent activity</summary>
     
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#243](https://github.com/homeframe/homeframe/pull/243) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-2. 💪 Opened PR [#837](https://github.com/Nauro-AI/nauro/pull/837) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-3. 🗣 Commented on [#835](https://github.com/Nauro-AI/nauro/issues/835#issuecomment-7562675055) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-4. 🎉 Merged PR [#221](https://github.com/Nayjest/ai-microcore/pull/221) in [Nayjest/ai-microcore](https://github.com/Nayjest/ai-microcore)
-5. 💪 Opened PR [#237](https://github.com/homeframe/homeframe/pull/237) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+1. 💪 Opened PR [#848](https://github.com/Nauro-AI/nauro/pull/848) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+2. 💪 Opened PR [#846](https://github.com/Nauro-AI/nauro/pull/846) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+3. 🗣 Commented on [#837](https://github.com/Nauro-AI/nauro/pull/837#issuecomment-7598033042) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+4. 💪 Opened PR [#259](https://github.com/homeframe/homeframe/pull/259) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+5. 💪 Opened PR [#253](https://github.com/homeframe/homeframe/pull/253) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
 <!--END_SECTION:activity-->
 
 </details>
