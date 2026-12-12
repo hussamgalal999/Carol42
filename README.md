@@ -115,11 +115,11 @@
  <summary>Recent activity</summary>
     
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#848](https://github.com/Nauro-AI/nauro/pull/848) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-2. 💪 Opened PR [#846](https://github.com/Nauro-AI/nauro/pull/846) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-3. 🗣 Commented on [#837](https://github.com/Nauro-AI/nauro/pull/837#issuecomment-7598033042) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-4. 💪 Opened PR [#259](https://github.com/homeframe/homeframe/pull/259) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-5. 💪 Opened PR [#253](https://github.com/homeframe/homeframe/pull/253) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+1. ❌ Closed PR [#215](https://github.com/Nayjest/ai-microcore/pull/215) in [Nayjest/ai-microcore](https://github.com/Nayjest/ai-microcore)
+2. 🗣 Commented on [#215](https://github.com/Nayjest/ai-microcore/pull/215#issuecomment-7632385499) in [Nayjest/ai-microcore](https://github.com/Nayjest/ai-microcore)
+3. 💪 Opened PR [#266](https://github.com/homeframe/homeframe/pull/266) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+4. 💪 Opened PR [#14938](https://github.com/sphinx-doc/sphinx/pull/14938) in [sphinx-doc/sphinx](https://github.com/sphinx-doc/sphinx)
+5. 💪 Opened PR [#848](https://github.com/Nauro-AI/nauro/pull/848) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
 <!--END_SECTION:activity-->
 
 </details>
