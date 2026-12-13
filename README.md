@@ -115,11 +115,11 @@
  <summary>Recent activity</summary>
     
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#215](https://github.com/Nayjest/ai-microcore/pull/215) in [Nayjest/ai-microcore](https://github.com/Nayjest/ai-microcore)
-2. 🗣 Commented on [#215](https://github.com/Nayjest/ai-microcore/pull/215#issuecomment-7632385499) in [Nayjest/ai-microcore](https://github.com/Nayjest/ai-microcore)
-3. 💪 Opened PR [#266](https://github.com/homeframe/homeframe/pull/266) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-4. 💪 Opened PR [#14938](https://github.com/sphinx-doc/sphinx/pull/14938) in [sphinx-doc/sphinx](https://github.com/sphinx-doc/sphinx)
-5. 💪 Opened PR [#848](https://github.com/Nauro-AI/nauro/pull/848) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+1. 🎉 Merged PR [#837](https://github.com/Nauro-AI/nauro/pull/837) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+2. 🎉 Merged PR [#848](https://github.com/Nauro-AI/nauro/pull/848) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+3. 🎉 Merged PR [#846](https://github.com/Nauro-AI/nauro/pull/846) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+4. 💪 Opened PR [#274](https://github.com/homeframe/homeframe/pull/274) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+5. 💪 Opened PR [#273](https://github.com/homeframe/homeframe/pull/273) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
 <!--END_SECTION:activity-->
 
 </details>
