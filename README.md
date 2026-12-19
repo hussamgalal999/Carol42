@@ -115,11 +115,11 @@
  <summary>Recent activity</summary>
     
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#837](https://github.com/Nauro-AI/nauro/pull/837) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-2. 🎉 Merged PR [#848](https://github.com/Nauro-AI/nauro/pull/848) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-3. 🎉 Merged PR [#846](https://github.com/Nauro-AI/nauro/pull/846) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
-4. 💪 Opened PR [#274](https://github.com/homeframe/homeframe/pull/274) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
-5. 💪 Opened PR [#273](https://github.com/homeframe/homeframe/pull/273) in [homeframe/homeframe](https://github.com/homeframe/homeframe)
+1. ❌ Closed PR [#30](https://github.com/hussamgalal999/QudSystem-software-company/pull/30) in [hussamgalal999/QudSystem-software-company](https://github.com/hussamgalal999/QudSystem-software-company)
+2. 🗣 Commented on [#30](https://github.com/hussamgalal999/QudSystem-software-company/pull/30#issuecomment-7865534267) in [hussamgalal999/QudSystem-software-company](https://github.com/hussamgalal999/QudSystem-software-company)
+3. 🎉 Merged PR [#837](https://github.com/Nauro-AI/nauro/pull/837) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+4. 🎉 Merged PR [#848](https://github.com/Nauro-AI/nauro/pull/848) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+5. 🎉 Merged PR [#846](https://github.com/Nauro-AI/nauro/pull/846) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
 <!--END_SECTION:activity-->
 
 </details>
