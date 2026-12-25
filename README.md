@@ -115,11 +115,11 @@
  <summary>Recent activity</summary>
     
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#14985](https://github.com/sphinx-doc/sphinx/issues/14985) in [sphinx-doc/sphinx](https://github.com/sphinx-doc/sphinx)
-2. 💪 Opened PR [#4](https://github.com/hussamgalal999/ATS_CV-Resume-Builder/pull/4) in [hussamgalal999/ATS_CV-Resume-Builder](https://github.com/hussamgalal999/ATS_CV-Resume-Builder)
-3. ❌ Closed PR [#30](https://github.com/hussamgalal999/QudSystem-software-company/pull/30) in [hussamgalal999/QudSystem-software-company](https://github.com/hussamgalal999/QudSystem-software-company)
-4. 🗣 Commented on [#30](https://github.com/hussamgalal999/QudSystem-software-company/pull/30#issuecomment-7865534267) in [hussamgalal999/QudSystem-software-company](https://github.com/hussamgalal999/QudSystem-software-company)
-5. 🎉 Merged PR [#837](https://github.com/Nauro-AI/nauro/pull/837) in [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro)
+1. ❌ Closed PR [#45](https://github.com/hussamgalal999/QudSystem-software-company/pull/45) in [hussamgalal999/QudSystem-software-company](https://github.com/hussamgalal999/QudSystem-software-company)
+2. 🗣 Commented on [#45](https://github.com/hussamgalal999/QudSystem-software-company/pull/45#issuecomment-8065636915) in [hussamgalal999/QudSystem-software-company](https://github.com/hussamgalal999/QudSystem-software-company)
+3. 💪 Opened PR [#45](https://github.com/hussamgalal999/QudSystem-software-company/pull/45) in [hussamgalal999/QudSystem-software-company](https://github.com/hussamgalal999/QudSystem-software-company)
+4. 💪 Opened PR [#44](https://github.com/hussamgalal999/QudSystem-software-company/pull/44) in [hussamgalal999/QudSystem-software-company](https://github.com/hussamgalal999/QudSystem-software-company)
+5. ❗ Opened issue [#14985](https://github.com/sphinx-doc/sphinx/issues/14985) in [sphinx-doc/sphinx](https://github.com/sphinx-doc/sphinx)
 <!--END_SECTION:activity-->
 
 </details>
